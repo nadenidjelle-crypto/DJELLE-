@@ -1,0 +1,6 @@
+{
+  "name": "MATCH BOT PRO",
+  "description": "Analyse automatique des matchs de football : pronostics 1X2, probabilités de victoire, statistiques et niveaux de confiance sur Android et ordinateur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
